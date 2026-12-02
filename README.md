@@ -8,7 +8,7 @@ Certified Senior Cloud Architect & Software Engineer with experience leading cro
 
 * 🌍  I'm based in Seattle
 * 🖥️  See my portfolio at [Github Pages](http://bschwarz.github.io)
-* ✉️  You can contact me at [brett.schwarz@gmail.com](mailto:brett.schwarz@gmail.com)
+* ✉️  You can contact me on [LinkedIn](https://www.linkedin.com/in/brettschwarz/)
 * 🧠  I'm currently learning Machine Learning and Generative AI
 * 👥  I'm looking to collaborate on interesting open source projects
 
